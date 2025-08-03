@@ -1,0 +1,5 @@
+# compiler output
+target/
+
+# editor
+.idea/
