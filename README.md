@@ -28,7 +28,7 @@ Here is how the project structure looks like:
 
 
 ## Example `src/project/main_project.rs`
-```
+```rust
 /// This function is called once when the scene is constructed
 pub fn setup(default_scene: &mut Scene) {
     println!("Hello world! from setup");
