@@ -4,6 +4,11 @@ Create your own physics simulations easily.
 ## What is it?
 A mini physics engine made with `raylib-rs`: Create your own rigid body simulations.
 
+## Demo
+
+https://github.com/user-attachments/assets/2ed32729-d3ce-4a19-b08d-057f58f02597
+
+
 ## How to get started?
 1. `git clone https://github.com/Yan1889/rust-game-engine`
 2. `cd rust_physics_engine && cargo run`
